@@ -3,7 +3,7 @@
   "displayName": "GliderUI Designer for VS Code",
   "description": "Visual designer for cross-platform PowerShell GUIs (GliderUI/Avalonia). Wraps the GUI Creator designer by Mynster9361.",
   "version": "2026.11.281200",
-  "publisher": "jakehildreth",
+  "publisher": "gilmourltd",
   "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
@@ -31,7 +31,7 @@
         {
           "id": "gliderui-designer",
           "title": "GliderUI Designer",
-          "icon": "media/gliderui.png"
+          "icon": "media/gliderui.svg"
         }
       ]
     },

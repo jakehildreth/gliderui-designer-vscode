@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="50mm"
+   height="50mm"
+   viewBox="0 0 50 50"
+   version="1.1"
+   id="svg1"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient13">
+      <stop
+         style="stop-color:#c87300;stop-opacity:1;"
+         offset="0"
+         id="stop12" />
+      <stop
+         style="stop-color:#f7ffb9;stop-opacity:1;"
+         offset="1"
+         id="stop13" />
+    </linearGradient>
+    <linearGradient
+       xlink:href="#linearGradient13"
+       id="linearGradient4"
+       x1="38.115112"
+       y1="46.261494"
+       x2="38.115112"
+       y2="32.859074"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       xlink:href="#linearGradient13"
+       id="linearGradient6"
+       gradientUnits="userSpaceOnUse"
+       x1="25.017231"
+       y1="49.061874"
+       x2="25.017231"
+       y2="2.4590304" />
+    <linearGradient
+       xlink:href="#linearGradient13"
+       id="linearGradient8"
+       x1="25.017231"
+       y1="49.061874"
+       x2="25.017231"
+       y2="2.4590304"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       xlink:href="#linearGradient13"
+       id="linearGradient10"
+       x1="38.115112"
+       y1="46.261494"
+       x2="38.115112"
+       y2="32.859074"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <path
+     style="display:inline;fill:url(#linearGradient6);fill-opacity:1;stroke:url(#linearGradient8);stroke-width:3.01002;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+     d="M 27.662614,8.3282029 46.813782,22.972042 3.2197601,43.193008 32.137084,21.341374 Z"
+     id="path455" />
+  <path
+     style="display:inline;fill:url(#linearGradient4);stroke:url(#linearGradient10);stroke-width:3.39168;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;fill-opacity:1"
+     d="m 33.109744,39.560282 h 10.01074"
+     id="path459" />
+</svg>

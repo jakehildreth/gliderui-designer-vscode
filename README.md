@@ -1,5 +1,7 @@
 # GliderUI Designer for VS Code
 
+<p align="center"><img src="media/gliderui_color.svg" alt="GliderUI logo" width="200"></p>
+
 Visual designer for cross-platform PowerShell GUIs, inside VS Code. Wraps the
 [GUI Creator](https://github.com/Mynster9361/guiCreatorPowerShell) designer by
 [Mynster9361](https://github.com/Mynster9361) and generates scripts for

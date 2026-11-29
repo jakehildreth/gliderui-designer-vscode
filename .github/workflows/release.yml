@@ -3,9 +3,9 @@ name: Release
 # Tag push drives a full release: the tag is the version (CalVer: vYYYY.M.DHHMM,
 # e.g. v2026.11.251430). A push to main instead creates a prerelease tagged
 # vYYYY.M.DHHMM-pre; prereleases accumulate until a full release deletes them.
-# Both stamp the version into package.json, build the .vsix, and attach it to a
-# GitHub Release. Marketplace publishing happens only for full releases and only
-# when VSCE_PAT exists.
+# GitHub Release. Marketplace publishing happens only for full releases and uses
+# Trusted Publishing (OIDC) — no PAT. Requires a Trusted Publishing policy on the
+# gilmourltd publisher for this repo/workflow.
 on:
   push:
     branches:
@@ -20,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  id-token: write
 
 jobs:
   release:
@@ -92,7 +93,5 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Publish to VS Code Marketplace
-        if: env.VSCE_PAT != '' && env.prerelease != 'true'
-        run: npx @vscode/vsce publish -p "$VSCE_PAT" --packagePath gliderui-designer-vscode-${{ env.version }}.vsix
-        env:
-          VSCE_PAT: ${{ secrets.VSCE_PAT }}
+        if: env.prerelease != 'true'
+        run: npx @vscode/vsce publish --oidc --packagePath gliderui-designer-vscode-${{ env.version }}.vsix

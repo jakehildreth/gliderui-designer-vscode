@@ -13,7 +13,11 @@ GUI Creator or GliderUI.
 
 ## Installation
 
-### From a .vsix file (no marketplace needed)
+### From the VS Code Marketplace (recommended)
+
+Install [GliderUI Designer for VS Code](https://marketplace.visualstudio.com/items?itemName=gilmourltd.gliderui-designer-vscode) from the Marketplace, or in VS Code: Extensions view → search **GliderUI Designer** → **Install**.
+
+### From a .vsix file
 
 1. Download the `.vsix` from [Releases](https://github.com/jakehildreth/gliderui-designer-vscode/releases):
    - **Stable:** the release marked **Latest** (tagged `vYYYY.M.DHHMM`).

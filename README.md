@@ -1,6 +1,6 @@
 # GliderUI Designer for VS Code
 
-<p align="center"><img src="media/gliderui_color.svg" alt="GliderUI logo" width="200"></p>
+<p align="center"><img src="icon.png" alt="GliderUI logo" width="128"></p>
 
 Visual designer for cross-platform PowerShell GUIs, inside VS Code. Wraps the
 [GUI Creator](https://github.com/Mynster9361/guiCreatorPowerShell) designer by
@@ -12,6 +12,11 @@ All design, codegen, and UI credit goes to
 [Mynster9361/guiCreatorPowerShell](https://github.com/Mynster9361/guiCreatorPowerShell) —
 this extension only hosts that designer inside VS Code. Not affiliated with
 GUI Creator or GliderUI.
+
+[![Watch the GUI Creator demo (1:53)](https://raw.githubusercontent.com/Mynster9361/guiCreatorPowerShell/main/docs/GUI-Creator-demo.jpg)](https://github.com/Mynster9361/guiCreatorPowerShell/blob/main/docs/GUI-Creator-demo.mp4)
+
+*The demo shows GUI Creator in the browser. In VS Code the designer is the same, and
+you don't need to clone anything or start a launcher.*
 
 ## Installation
 

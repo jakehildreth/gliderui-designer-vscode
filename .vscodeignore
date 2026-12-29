@@ -2,6 +2,7 @@
 src/**
 designer/tests/**
 designer/.github/**
+designer/docs/**
 designer/Start-GuiCreator.ps1
 tsconfig.json
 package-lock.json

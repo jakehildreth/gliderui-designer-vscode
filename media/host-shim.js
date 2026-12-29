@@ -3,7 +3,7 @@
  * browser/local-server seams (localStorage, file downloads, window.open, the
  * Start-GuiCreator.ps1 HTTP runner) with postMessage calls to the extension host.
  *
- * Depends only on upstream's public surface: window.GC (GC.runner), the output
+ * Depends only on upstream's public surface: window.GC (GC.runner, GC.confirm), the output
  * panel DOM ids (#outLines, #outStatus, #outStop, #outputPanel, #fileInput), and
  * the gc-runner CustomEvent. If upstream renames any of these, this shim must be
  * updated. */
@@ -15,10 +15,8 @@
 
   const state = { info: null, running: false, script: '', onLink: null };
   /* The webview is sandboxed without allow-modals: confirm()/alert()/prompt()
-   * are ignored, which silently cancels upstream actions that guard on them
-   * (open example, new form, delete form). State persists via workspaceState
-   * autosave, so auto-accepting matches desktop-app behavior. */
-  window.confirm = () => true;
+   * are ignored. Upstream asks through the async GC.confirm instead (open
+   * example, new form, delete form), which is replaced below. */
   window.alert = () => undefined;
   window.prompt = () => null;
   let pending = 0;
@@ -35,6 +33,10 @@
       send(Object.assign({ type, _req: id }, extra));
     });
   }
+
+  /* Upstream awaits this before destructive actions. The host shows a native
+   * modal; `accept` is the label of its confirm button. */
+  GC.confirm = async (message, accept) => (await request('confirm', { message, accept })).accepted === true;
 
   window.addEventListener('message', (event) => {
     const msg = event.data;

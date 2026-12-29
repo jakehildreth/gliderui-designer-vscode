@@ -119,6 +119,12 @@ async function handleMessage(context: vscode.ExtensionContext, msg: { type: stri
       }
       break;
     }
+    case 'confirm': {
+      const accept = String(msg.accept ?? 'OK');
+      const picked = await vscode.window.showWarningMessage(String(msg.message ?? ''), { modal: true }, accept);
+      post({ ...reqId, type: 'confirm', accepted: picked === accept });
+      break;
+    }
     case 'openExternal':
       void vscode.env.openExternal(vscode.Uri.parse(String(msg.url)));
       break;

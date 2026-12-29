@@ -70,7 +70,8 @@ go through VS Code instead of the browser.
 - `designer/` — the upstream GUI Creator, included as a git submodule and used
   byte-identical. Upstream changes arrive with `git submodule update --remote designer`.
 - `media/host-shim.js` — injected into the webview after upstream's scripts; reroutes
-  the browser seams (runner HTTP API, localStorage, file downloads, `window.open`)
+  the browser seams (runner HTTP API, localStorage, file downloads, `window.open`,
+  confirmation prompts)
   to the extension host.
 - `src/extension.ts` — webview host, pwsh process management, GliderUI readiness checks.
 
